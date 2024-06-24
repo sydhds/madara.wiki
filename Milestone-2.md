@@ -139,8 +139,8 @@ where
 }
 ```
 
-Note: Client == Substrate client - defined line 97
-Note2: self.executor -> impl CallExecutor<Block, Backend = B> + Send + Sync
+1. Note: Client == Substrate client - defined line 97
+1. Note: self.executor -> impl CallExecutor<Block, Backend = B> + Send + Sync
 
 Question: Which struct implements CallExecutor trait (defined in substrate/client/api/src/call_executor.rs - line 44) ?
 
@@ -218,10 +218,10 @@ line: 272
 }
 ```
 
-Note: StateMachine call_data field type: &'a [u8]
-Note: self.exec -> impl CodeExecutor (defined in substrate/primitives/core/src/traits.rs - line 40)
-Question: Which struct impl CodeExecutor -> NativeElseWasmExecutor
-Note2: NativeElseWasmExecutor defined in substrate/client/executor/src/executor.rs - line 562
+1. Note: StateMachine call_data field type: &'a [u8]
+1. Note: self.exec -> impl CodeExecutor (defined in substrate/primitives/core/src/traits.rs - line 40)
+1. Question: Which struct impl CodeExecutor -> NativeElseWasmExecutor
+1. Note2: NativeElseWasmExecutor defined in substrate/client/executor/src/executor.rs - line 562
 
 ### Madara
 
