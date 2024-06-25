@@ -1,6 +1,7 @@
 ## Madara dev
 
 * Use cargo cache on compilation error
+* `cargo clean && cargo cache -a && rm -v ~/.cargo/git/`
 
 ## Substrate dev
 
